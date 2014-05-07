@@ -11,7 +11,7 @@ v1.0 TODO List (most will move to the issue tracker as individual items once we'
 * Ability to trigger remote video playback on a slave Pi (needs to honor RealmID and SlaveID and have a new command added to the remote protocol to fire a video.  also needs to keep master/slave video sync in mind)
 * Fix the bugs mentioned on github.
 * Reclaim master branch after v0.3.0 release: Sync stage back to master, Update scripts/startup to prevent v0.1.x systems from updating anymore, Change github to show master as main branch again, then: Dev branches off master, dev merge to master, master to stage, stage to release branches
-* Write up Wiki page for code branch flow (ie, described above from master to stage to release) (this is being worked on by already)
+* Write up Wiki page for code branch flow (ie, described above from master to stage to release) (this is being worked on already)
 
 Future TODO/Feature List
 * Fill in the rest of this TODO list
