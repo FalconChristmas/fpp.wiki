@@ -11,36 +11,36 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setChannelOutputs | PENDING | xLights (ALL) | 
 | setUniverses | PENDING | NONE |
 | getDNSInfo | PENDING | NONE |
-| setDNSInfo|PENDING | TBD |
-| getFPPDUptime|PENDING | TBD |
-| applyInterfaceInfo|PENDING | TBD |
-| getInterfaceInfo|PENDING | TBD |
-| setInterfaceInfo|PENDING | TBD |
-| getFPPSystems|PENDING | TBD |
-| getFPPstatus|PENDING | TBD |
-| getSetting|PENDING | TBD |
-| setSetting|PENDING | TBD |
-| startSequence|PENDING | TBD |
-| stopSequence|PENDING | TBD |
-| toggleSequencePause|PENDING | TBD |
-| singleStepSequence|PENDING | TBD |
-| singleStepSequenceBack|PENDING | TBD |
-| getPlayListEntries|PENDING | TBD |
-| getSequenceInfo|PENDING | TBD |
-| getMediaDuration|PENDING | TBD |
-| getFileSize|PENDING | TBD |
-| copyFile|PENDING | TBD |
-| renameFile|PENDING | TBD |
-| getPluginSetting|PENDING | TBD |
-| setPluginSetting|PENDING | TBD |
+| setDNSInfo|PENDING | NONE|
+| getFPPDUptime|PENDING | MultiSync???|
+| applyInterfaceInfo|PENDING | NONE|
+| getInterfaceInfo|PENDING | NONE|
+| setInterfaceInfo|PENDING | NONE|
+| getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)|
+| getFPPstatus|PENDING | MultiSync (<5.0)???|
+| getSetting|PENDING | NONE|
+| setSetting|PENDING | xLights (ALL)|
+| startSequence|PENDING | NONE|
+| stopSequence|PENDING | NONE|
+| toggleSequencePause|PENDING | NONE|
+| singleStepSequence|PENDING | NONE|
+| singleStepSequenceBack|PENDING | NONE|
+| getPlayListEntries|PENDING | NONE|
+| getSequenceInfo|PENDING | NONE|
+| getMediaDuration|PENDING | NONE|
+| getFileSize|PENDING | NONE|
+| copyFile|PENDING | NONE |
+| renameFile|PENDING | NONE|
+| getPluginSetting|PENDING | TBD|
+| setPluginSetting|PENDING | TBD|
 | getPluginJSON|PENDING | TBD |
 | setPluginJSON|PENDING | TBD |
-| saveScript|PENDING | TBD |
-| setTestMode|PENDING | TBD |
-| getTestMode|PENDING | TBD |
-| setupExtGPIO|PENDING | TBD |
-| extGPIO|PENDING | TBD |
-| getSysInfo|PENDING | TBD |
-| getHostNameInfo|PENDING | TBD |
-| clearPersistentNetNames|PENDING | TBD |
-| createPersistentNetNames|PENDING | TBD |
+| saveScript|PENDING | NONE|
+| setTestMode|PENDING | NONE|
+| getTestMode|PENDING | NONE|
+| setupExtGPIO|PENDING | NONE|
+| extGPIO|PENDING | NONE|
+| getSysInfo|PENDING | xLlights(ALL) |
+| getHostNameInfo|PENDING | NONE|
+| clearPersistentNetNames|PENDING | NONE|
+| createPersistentNetNames|PENDING | NONE|
