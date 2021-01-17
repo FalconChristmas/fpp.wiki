@@ -1,4 +1,4 @@
-# FPP 5.0 API
+# FPP 5.0 API Migration Documentation
 With FPP 5.0, the FPP will be depreciating the fppjson.php and fppxml.php APIs.  Relevant end points will be ported to the REST api which is already documented on every FPP instance using /apihelp.php page. This document is being used to track progress.  Where known, this also describes where external systems like xLights or older multi-sync interfaces depend on the legacy end point.
 
 
