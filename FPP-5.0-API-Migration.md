@@ -11,3 +11,36 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setChannelOutputs | PENDING | xLights (ALL) | 
 | setUniverses | PENDING | NONE |
 | getDNSInfo | PENDING | NONE |
+| setDNSInfo|PENDING | TBD |
+| getFPPDUptime|PENDING | TBD |
+| applyInterfaceInfo|PENDING | TBD |
+| getInterfaceInfo|PENDING | TBD |
+| setInterfaceInfo|PENDING | TBD |
+| getFPPSystems|PENDING | TBD |
+| getFPPstatus|PENDING | TBD |
+| getSetting|PENDING | TBD |
+| setSetting|PENDING | TBD |
+| startSequence|PENDING | TBD |
+| stopSequence|PENDING | TBD |
+| toggleSequencePause|PENDING | TBD |
+| singleStepSequence|PENDING | TBD |
+| singleStepSequenceBack|PENDING | TBD |
+| getPlayListEntries|PENDING | TBD |
+| getSequenceInfo|PENDING | TBD |
+| getMediaDuration|PENDING | TBD |
+| getFileSize|PENDING | TBD |
+| copyFile|PENDING | TBD |
+| renameFile|PENDING | TBD |
+| getPluginSetting|PENDING | TBD |
+| setPluginSetting|PENDING | TBD |
+| getPluginJSON|PENDING | TBD |
+| setPluginJSON|PENDING | TBD |
+| saveScript|PENDING | TBD |
+| setTestMode|PENDING | TBD |
+| getTestMode|PENDING | TBD |
+| setupExtGPIO|PENDING | TBD |
+| extGPIO|PENDING | TBD |
+| getSysInfo|PENDING | TBD |
+| getHostNameInfo|PENDING | TBD |
+| clearPersistentNetNames|PENDING | TBD |
+| createPersistentNetNames|PENDING | TBD |
