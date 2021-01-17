@@ -3,9 +3,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 
 
 ## fppjson.php
-| Old Endpoint| New End Point | External Usage |
+| Old Endpoint| New End Point | Used Externally by |
 | --- | --- | --- |
 | getOutputProcessors | PENDING| NONE |
 | setOutputProcessors | PENDING | NONE |
 | getChannelOutputs | PENDING | xLights (ALL) |
 | setChannelOutputs | PENDING | xLights (ALL) | 
+| setUniverses | PENDING | NONE |
+| getDNSInfo | PENDING | NONE |
