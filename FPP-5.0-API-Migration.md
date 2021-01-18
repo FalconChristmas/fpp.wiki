@@ -7,23 +7,24 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 
 ## Conversion Status
 * **NOT READY** : Will be replaced by not designed yet
-* **DESIGNED** : End point Proposed but not yet implemented
+* **PROPOSED** : New Endpoint Proposed
+* **DESIGNED** : End point agreed to by dev team but not yet implemented.
 * **COMPLETE** : New Endpoint in Master and FPP Endpoint updated to use it.
 
 
 ## fppjson.php
 | Old Endpoint| New End Point | Used Externally by | Status | 
 | --- | --- | --- | --- |
-| getOutputProcessors | PENDING| NONE | NOT READY |
-| setOutputProcessors | PENDING | NONE | NOT READY |
-| getChannelOutputs | PENDING | xLights (ALL) | NOT READY |
-| setChannelOutputs | PENDING | xLights (ALL) | NOT READY |
+| getOutputProcessors | GET /api/outputProcessors| NONE | PROPOSED|
+| setOutputProcessors | POST /api/outputProcessors (still full JSON) | NONE | PROPOSED |
+| getChannelOutputs | GET /api/channelOutputs | xLights (ALL) | PROPOSED |
+| setChannelOutputs | POST /api/channelOutputs (still full JSON) | xLights (ALL) | PROPOSED |
 | setUniverses | PENDING | NONE | NOT READY |
-| getDNSInfo | PENDING | NONE | NOT READY |
-| setDNSInfo|PENDING | NONE| NOT READY |
+| getDNSInfo | GET /api/network/dns | NONE | PROPOSED  |
+| setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
 | getFPPDUptime|PENDING | MultiSync???| NOT READY |
 | applyInterfaceInfo|PENDING | NONE| NOT READY |
-| getInterfaceInfo|PENDING | NONE| NOT READY |
+| getInterfaceInfo|exiting GET /api/network/interface sufficient ?? | NONE| NOT READY |
 | setInterfaceInfo|PENDING | NONE| NOT READY |
 | getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)| NOT READY |
 | getFPPstatus|PENDING | MultiSync (<5.0)???| NOT READY |
