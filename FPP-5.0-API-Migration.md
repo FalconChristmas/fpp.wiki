@@ -1,46 +1,51 @@
 # FPP 5.0 API Migration Documentation
 With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  Relevant end points will be ported to the REST api which is already documented on every FPP instance using /apihelp.php page. This document is being used to track progress.  Where known, this also describes where external systems like xLights or older multi-sync interfaces depend on the legacy end point.
 
+## Status
+* **NOT READY** : Will be replaced by not designed yet
+* **DESIGNED** : End point Proposed but not yet implemented
+* **COMPLETE** : New Endpoint in Master and FPP Endpoint updated to use it.
+
 
 ## fppjson.php
-| Old Endpoint| New End Point | Used Externally by |
-| --- | --- | --- |
-| getOutputProcessors | PENDING| NONE |
-| setOutputProcessors | PENDING | NONE |
-| getChannelOutputs | PENDING | xLights (ALL) |
-| setChannelOutputs | PENDING | xLights (ALL) | 
-| setUniverses | PENDING | NONE |
-| getDNSInfo | PENDING | NONE |
-| setDNSInfo|PENDING | NONE|
-| getFPPDUptime|PENDING | MultiSync???|
-| applyInterfaceInfo|PENDING | NONE|
-| getInterfaceInfo|PENDING | NONE|
-| setInterfaceInfo|PENDING | NONE|
-| getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)|
-| getFPPstatus|PENDING | MultiSync (<5.0)???|
-| getSetting|PENDING | NONE|
-| setSetting|PENDING | xLights (ALL)|
-| startSequence|PENDING | NONE|
-| stopSequence|PENDING | NONE|
-| toggleSequencePause|PENDING | NONE|
-| singleStepSequence|PENDING | NONE|
-| singleStepSequenceBack|PENDING | NONE|
-| getPlayListEntries|PENDING | NONE|
-| getSequenceInfo|PENDING | NONE|
-| getMediaDuration|PENDING | NONE|
-| getFileSize|PENDING | NONE|
-| copyFile|PENDING | NONE |
-| renameFile|PENDING | NONE|
-| getPluginSetting|PENDING | TBD|
-| setPluginSetting|PENDING | TBD|
-| getPluginJSON|PENDING | TBD |
-| setPluginJSON|PENDING | TBD |
-| saveScript|PENDING | NONE|
-| setTestMode|PENDING | NONE|
-| getTestMode|PENDING | NONE|
-| setupExtGPIO|PENDING | NONE|
-| extGPIO|PENDING | NONE|
-| getSysInfo|PENDING | xLlights(ALL) |
-| getHostNameInfo|PENDING | NONE|
-| clearPersistentNetNames|PENDING | NONE|
-| createPersistentNetNames|PENDING | NONE|
+| Old Endpoint| New End Point | Used Externally by | Status | 
+| --- | --- | --- | --- |
+| getOutputProcessors | PENDING| NONE | NOT READY |
+| setOutputProcessors | PENDING | NONE | NOT READY |
+| getChannelOutputs | PENDING | xLights (ALL) | NOT READY |
+| setChannelOutputs | PENDING | xLights (ALL) | NOT READY |
+| setUniverses | PENDING | NONE | NOT READY |
+| getDNSInfo | PENDING | NONE | NOT READY |
+| setDNSInfo|PENDING | NONE| NOT READY |
+| getFPPDUptime|PENDING | MultiSync???| NOT READY |
+| applyInterfaceInfo|PENDING | NONE| NOT READY |
+| getInterfaceInfo|PENDING | NONE| NOT READY |
+| setInterfaceInfo|PENDING | NONE| NOT READY |
+| getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)| NOT READY |
+| getFPPstatus|PENDING | MultiSync (<5.0)???| NOT READY |
+| getSetting|PENDING | NONE| NOT READY |
+| setSetting|PENDING | xLights (ALL)| NOT READY |
+| startSequence|PENDING | NONE| NOT READY |
+| stopSequence|PENDING | NONE| NOT READY |
+| toggleSequencePause|PENDING | NONE| NOT READY |
+| singleStepSequence|PENDING | NONE| NOT READY |
+| singleStepSequenceBack|PENDING | NONE| NOT READY |
+| getPlayListEntries|PENDING | NONE| NOT READY |
+| getSequenceInfo|PENDING | NONE| NOT READY |
+| getMediaDuration|PENDING | NONE| NOT READY |
+| getFileSize|PENDING | NONE| NOT READY |
+| copyFile|PENDING | NONE | NOT READY |
+| renameFile|PENDING | NONE| NOT READY |
+| getPluginSetting|PENDING | TBD| NOT READY |
+| setPluginSetting|PENDING | TBD| NOT READY |
+| getPluginJSON|PENDING | TBD | NOT READY |
+| setPluginJSON|PENDING | TBD | NOT READY |
+| saveScript|PENDING | NONE| NOT READY |
+| setTestMode|PENDING | NONE| NOT READY |
+| getTestMode|PENDING | NONE| NOT READY |
+| setupExtGPIO|PENDING | NONE| NOT READY |
+| extGPIO|PENDING | NONE| NOT READY |
+| getSysInfo|PENDING | xLights(ALL) | NOT READY |
+| getHostNameInfo|PENDING | NONE| NOT READY |
+| clearPersistentNetNames|PENDING | NONE| NOT READY |
+| createPersistentNetNames|PENDING | NONE| NOT READY |
