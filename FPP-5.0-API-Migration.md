@@ -24,8 +24,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
 | getFPPDUptime|PENDING | MultiSync???| NOT READY |
 | applyInterfaceInfo|PENDING | NONE| NOT READY |
-| getInterfaceInfo|exiting GET /api/network/interface/:interface | NONE| NOT READY |
-| setInterfaceInfo| POST /api/network/interface/:interface | NONE| NOT READY |
+| getInterfaceInfo| GET /api/network/interface/:interface | NONE| PROPOSED  |
+| setInterfaceInfo| POST /api/network/interface/:interface | NONE| PROPOSED  |
 | getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)| NOT READY |
 | getFPPstatus|PENDING | MultiSync (<5.0)???| NOT READY |
 | getSetting|PENDING | NONE| NOT READY |
