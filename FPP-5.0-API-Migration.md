@@ -2,7 +2,7 @@
 With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  Relevant end points will be ported to the REST api which is already documented on every FPP instance using /apihelp.php page. This document is being used to track progress.  Where known, this also describes where external systems like xLights or older multi-sync interfaces depend on the legacy end point. Going forward, the follow conventions will be used for the REST API
 * **GET** - Fetch value
 * **PUT** - Update a value
-* **POST** - Create new 
+* **POST** - Create new (or replace full)
 * **DELETE** - Remove record 
 
 ## Conversion Status
@@ -24,8 +24,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
 | getFPPDUptime|PENDING | MultiSync???| NOT READY |
 | applyInterfaceInfo|PENDING | NONE| NOT READY |
-| getInterfaceInfo|exiting GET /api/network/interface sufficient ?? | NONE| NOT READY |
-| setInterfaceInfo|PENDING | NONE| NOT READY |
+| getInterfaceInfo|exiting GET /api/network/interface/:interface | NONE| NOT READY |
+| setInterfaceInfo| POST /api/network/interface/:interface | NONE| NOT READY |
 | getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)| NOT READY |
 | getFPPstatus|PENDING | MultiSync (<5.0)???| NOT READY |
 | getSetting|PENDING | NONE| NOT READY |
