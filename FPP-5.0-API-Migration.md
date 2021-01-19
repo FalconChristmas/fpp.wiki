@@ -9,6 +9,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 * **NOT READY** : Will be replaced by not designed yet
 * **PROPOSED** : New Endpoint Proposed
 * **DESIGNED** : End point agreed to by dev team but not yet implemented.
+* **API READY** : End point implemented, but UI not updated to use it everywhere.
 * **COMPLETE** : New Endpoint in Master and FPP Endpoint updated to use it.
 
 
@@ -28,11 +29,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setInterfaceInfo| POST /api/network/interface/:interface | NONE| PROPOSED  |
 | getFPPSystems|PENDING | xLights (ALL), MultiSync (<5.0)| NOT READY |
 | getFPPstatus|PENDING | MultiSync (<5.0)???| NOT READY |
-| getSetting|PENDING | NONE| NOT READY |
-| setSetting|PENDING | xLights (ALL)| NOT READY |
-| startSequence|PENDING | NONE| NOT READY |
-| stopSequence|PENDING | NONE| NOT READY |
-| toggleSequencePause|PENDING | NONE| NOT READY |
+| getSetting|GET /api/settings/:SettingName| NONE| API READY |
+| setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
+| startSequence | DEPRECATE - No Replacemenent | NONE|  |
+| stopSequence | DEPRECATE - No Replacemenent | NONE| NOT READY |
+| toggleSequencePause | PENDING | NONE| NOT READY |
 | singleStepSequence|PENDING | NONE| NOT READY |
 | singleStepSequenceBack|PENDING | NONE| NOT READY |
 | getPlayListEntries|PENDING | NONE| NOT READY |
