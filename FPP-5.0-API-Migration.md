@@ -31,11 +31,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getFPPstatus | GET /api/fppd/status | MultiSync (<5.0)???| API READY |
 | getSetting|GET /api/settings/:SettingName| NONE| API READY |
 | setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
-| startSequence | DEPRECATE - No Replacemenent | NONE|  |
-| stopSequence | DEPRECATE - No Replacemenent | NONE| NOT READY |
-| toggleSequencePause | PENDING | NONE| NOT READY |
-| singleStepSequence|PENDING | NONE| NOT READY |
-| singleStepSequenceBack|PENDING | NONE| NOT READY |
+| startSequence | DEPRECATE - No Replacement | NONE| PROPOSED |
+| stopSequence | DEPRECATE - No Replacement | NONE| NOT READY |
+| toggleSequencePause | DEPRECATE - No Replacement| NONE| PROPOSED |
+| singleStepSequence| DEPRECATE - No Replacement| NONE| PROPOSED |
+| singleStepSequenceBack| DEPRECATE - No Replacement| NONE| PROPOSED |
 | getPlayListEntries|PENDING | NONE| NOT READY |
 | getSequenceInfo|PENDING | NONE| NOT READY |
 | getMediaDuration|PENDING | NONE| NOT READY |
