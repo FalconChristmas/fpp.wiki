@@ -20,7 +20,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setOutputProcessors | POST /api/outputProcessors (still full JSON) | NONE | PROPOSED |
 | getChannelOutputs | GET /api/channelOutputs | xLights (ALL) | PROPOSED |
 | setChannelOutputs | POST /api/channelOutputs (still full JSON) | xLights (ALL) | PROPOSED |
-| setUniverses | Remove? Not sure why this can't be UI only| NONE | NOT READY |
+| setUniverses | Remove? Not sure why this can't be UI only| NONE | PROPOSED |
 | getDNSInfo | GET /api/network/dns | NONE | PROPOSED  |
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
 | getFPPDUptime | Add to GET api/fppd/status | NONE | PROPOSED |
