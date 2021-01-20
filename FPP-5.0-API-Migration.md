@@ -37,7 +37,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | singleStepSequence| DEPRECATE - No Replacement| NONE| PROPOSED |
 | singleStepSequenceBack| DEPRECATE - No Replacement| NONE| PROPOSED |
 | getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName with mergeSubs and fromMemory| NONE| NOT READY |
-| getSequenceInfo|PENDING | NONE| NOT READY |
+| getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration|PENDING | NONE| NOT READY |
 | getFileSize|PENDING | NONE| NOT READY |
 | copyFile|PENDING | NONE | NOT READY |
