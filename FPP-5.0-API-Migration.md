@@ -23,7 +23,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setUniverses | Remove? Not sure why this can't be UI only| NONE | PROPOSED |
 | getDNSInfo | GET /api/network/dns | NONE | PROPOSED  |
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
-| getFPPDUptime | Add to GET api/fppd/status | NONE | PROPOSED |
+| getFPPDUptime | Add to existing GET api/fppd/status | NONE | PROPOSED |
 | applyInterfaceInfo|PENDING | NONE| NOT READY |
 | getInterfaceInfo| GET /api/network/interface/:interface | NONE| PROPOSED  |
 | setInterfaceInfo| POST /api/network/interface/:interface | NONE| PROPOSED  |
