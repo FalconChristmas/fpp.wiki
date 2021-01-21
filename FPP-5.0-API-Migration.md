@@ -39,7 +39,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName/mergeSubs/fromMemory <br/> (mergeSubs and fromMemory are optional)| NONE| PROPOSED  |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
-| getFileSize|PENDING | NONE| NOT READY |
+| getFileSize|GET /api/media/:MediaName/meta<br/>GET /api/sequence/:Name/meta (enhanced)<br/>GET /api/effect/:Name/meta| NONE| NOT READY |
 | copyFile|PENDING | NONE | NOT READY |
 | renameFile|PENDING | NONE| NOT READY |
 | getPluginSetting|PENDING | TBD| NOT READY |
