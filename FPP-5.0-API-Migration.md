@@ -41,17 +41,17 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
 | getFileSize|GET /api/media/:MediaName/meta<br/>GET /api/sequence/:Name/meta (enhanced)<br/>GET /api/effect/:Name/meta| NONE| PROPOSED |
 | copyFile|Depreciated (Only supported on Scripts Today)| NONE | PROPOSED |
-| renameFile|GET /api/media/:MediaName/rename/:newName<br/>GET /api/sequence/:Name/rename/:newName (enhanced)<br/>GET /api/effect/:Name/rename/:newName| NONE| PROPOSED |
+| renameFile|GET /api/media/:MediaName/rename/:newName<br/>GET /api/sequence/:Name/rename/:newName (enhanced)<br/>GET /api/effect/:Name/rename/:newName <br/>GET /api/script/:Name/rename/:newName| NONE| PROPOSED |
 | getPluginSetting | GET /api/plugin/:plugin/setting/:key | Plugins | PROPOSED  |
 | setPluginSetting | POST /api/plugin/:plugin/setting/:key| Plugins | PROPOSED |
 | getPluginJSON | GET /api/plugin/:plugin/json | Plugins | PROPOSED  |
 | setPluginJSON | POST /api/plugin/:plugin/json | Plugins | PROPOSED  |
-| saveScript|PENDING | NONE| NOT READY |
-| setTestMode|PENDING | NONE| NOT READY |
-| getTestMode|PENDING | NONE| NOT READY |
-| setupExtGPIO|PENDING | NONE| NOT READY |
-| extGPIO|PENDING | NONE| NOT READY |
-| getSysInfo|PENDING | xLights(ALL) | NOT READY |
-| getHostNameInfo|PENDING | NONE| NOT READY |
-| clearPersistentNetNames|PENDING | NONE| NOT READY |
-| createPersistentNetNames|PENDING | NONE| NOT READY |
+| saveScript | POST /api/script/:Name| NONE | PROPOSED |
+| setTestMode | POST /api/testmode | NONE| PROPOSED  |
+| getTestMode | GET /api/testmode | NONE| PROPOSED  |
+| setupExtGPIO | PENDING | NONE| NOT READY |
+| extGPIO | PENDING | NONE| NOT READY |
+| getSysInfo | PENDING | xLights(ALL) | NOT READY |
+| getHostNameInfo | PENDING | NONE| NOT READY |
+| clearPersistentNetNames | PENDING | NONE| NOT READY |
+| createPersistentNetNames | PENDING | NONE| NOT READY |
