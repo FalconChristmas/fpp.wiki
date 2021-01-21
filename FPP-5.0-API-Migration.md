@@ -31,12 +31,12 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getFPPstatus | GET /api/fppd/status | MultiSync (<5.0)???| API READY |
 | getSetting|GET /api/settings/:SettingName| NONE| API READY |
 | setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
-| startSequence | GET /api/sequence/:SequenceName/start/repeat (repeat is optional) | NONE| PROPOSED |
-| stopSequence | GET /api/sequence/:SequenceName/stop (also /resume)| NONE| PROPOSED |
-| toggleSequencePause | GET /api/sequence/:SequenceName/pause  | NONE| PROPOSED |
-| singleStepSequence| GET /api/sequence/:SequenceName/step (only valid when paused) | NONE| PROPOSED |
-| singleStepSequenceBack| GET /api/sequence/:SequenceName/stepback (only valid when paused)| NONE| PROPOSED |
-| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName/mergeSubs/fromMemory (mergeSubs and fromMemory are optional)| NONE| NOT READY |
+| startSequence | GET /api/sequence/:SequenceName/start/repeat <br/>(repeat is optional) | NONE| PROPOSED |
+| stopSequence | GET /api/sequence/:SequenceName/stop | NONE| PROPOSED |
+| toggleSequencePause | GET /api/sequence/:SequenceName/pause (also /resume) | NONE| PROPOSED |
+| singleStepSequence| GET /api/sequence/:SequenceName/step <br/>(only valid when paused) | NONE| PROPOSED |
+| singleStepSequenceBack| GET /api/sequence/:SequenceName/stepback <br/>(only valid when paused)| NONE| PROPOSED |
+| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName/mergeSubs/fromMemory <br/> (mergeSubs and fromMemory are optional)| NONE| NOT READY |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
 | getFileSize|PENDING | NONE| NOT READY |
