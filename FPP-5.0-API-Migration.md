@@ -32,11 +32,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getSetting|GET /api/settings/:SettingName| NONE| API READY |
 | setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
 | startSequence | GET /api/sequence/:SequenceName/start/repeat (repeat is optional) | NONE| PROPOSED |
-| stopSequence | GET /api/sequence/:SequenceName/stop (also /resume)| NONE| NOT READY |
+| stopSequence | GET /api/sequence/:SequenceName/stop (also /resume)| NONE| PROPOSED |
 | toggleSequencePause | GET /api/sequence/:SequenceName/pause  | NONE| PROPOSED |
-| singleStepSequence| DEPRECATE - No Replacement| NONE| PROPOSED |
-| singleStepSequenceBack| DEPRECATE - No Replacement| NONE| PROPOSED |
-| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName with mergeSubs and fromMemory| NONE| NOT READY |
+| singleStepSequence| GET /api/sequence/:SequenceName/step (only valid when paused) | NONE| PROPOSED |
+| singleStepSequenceBack| GET /api/sequence/:SequenceName/stepback (only valid when paused)| NONE| PROPOSED |
+| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName/mergeSubs/fromMemory (mergeSubs and fromMemory are optional)| NONE| NOT READY |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
 | getFileSize|PENDING | NONE| NOT READY |
