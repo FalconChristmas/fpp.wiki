@@ -39,13 +39,13 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName/mergeSubs/fromMemory <br/> (mergeSubs and fromMemory are optional)| NONE| PROPOSED  |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
-| getFileSize|GET /api/media/:MediaName/meta<br/>GET /api/sequence/:Name/meta (enhanced)<br/>GET /api/effect/:Name/meta| NONE| NOT READY |
-| copyFile|Depreciated (Only supported on Scripts Today)| NONE | NOT READY |
+| getFileSize|GET /api/media/:MediaName/meta<br/>GET /api/sequence/:Name/meta (enhanced)<br/>GET /api/effect/:Name/meta| NONE| PROPOSED |
+| copyFile|Depreciated (Only supported on Scripts Today)| NONE | PROPOSED |
 | renameFile|GET /api/media/:MediaName/rename/:newName<br/>GET /api/sequence/:Name/rename/:newName (enhanced)<br/>GET /api/effect/:Name/rename/:newName| NONE| NOT READY |
-| getPluginSetting|PENDING | TBD| NOT READY |
-| setPluginSetting|PENDING | TBD| NOT READY |
-| getPluginJSON|PENDING | TBD | NOT READY |
-| setPluginJSON|PENDING | TBD | NOT READY |
+| getPluginSetting | GET /api/plugin/:plugin/setting/:key | Plugins | PROPOSED  |
+| setPluginSetting | POST /api/plugin/:plugin/setting/:key| TBD| PROPOSED |
+| getPluginJSON | GET /api/plugin/:plugin/json | TBD | PROPOSED  |
+| setPluginJSON | POST /api/plugin/:plugin/json | TBD | PROPOSED  |
 | saveScript|PENDING | NONE| NOT READY |
 | setTestMode|PENDING | NONE| NOT READY |
 | getTestMode|PENDING | NONE| NOT READY |
