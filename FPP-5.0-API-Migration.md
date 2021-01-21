@@ -40,8 +40,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
 | getFileSize|GET /api/media/:MediaName/meta<br/>GET /api/sequence/:Name/meta (enhanced)<br/>GET /api/effect/:Name/meta| NONE| NOT READY |
-| copyFile|PENDING | NONE | NOT READY |
-| renameFile|PENDING | NONE| NOT READY |
+| copyFile|Depreciated (Only supported on Scripts Today)| NONE | NOT READY |
+| renameFile|GET /api/media/:MediaName/rename/:newName<br/>GET /api/sequence/:Name/rename/:newName (enhanced)<br/>GET /api/effect/:Name/rename/:newName| NONE| NOT READY |
 | getPluginSetting|PENDING | TBD| NOT READY |
 | setPluginSetting|PENDING | TBD| NOT READY |
 | getPluginJSON|PENDING | TBD | NOT READY |
