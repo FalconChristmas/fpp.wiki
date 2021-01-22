@@ -55,3 +55,58 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getHostNameInfo | Enhance GET /api/fppd/status | NONE| PROPOSED   |
 | clearPersistentNetNames | DELETE /api/network/presisentNames| NONE| PROPOSED  |
 | createPersistentNetNames | POST /api/network/presisentNames | NONE| PROPOSED  |
+
+
+
+## fppxml.php
+| Old Endpoint| New End Point | Used Externally by | Status | 
+| --- | --- | --- | --- |
+| changeGitBranch | POST /api/git/branch | TBD | NOT READY |
+| cloneUniverse | TBD | TBD | NOT READY |
+| deleteEffect | TBD | TBD | NOT READY |
+| deleteEvent | TBD | TBD | NOT READY |
+| deleteFile | TBD | TBD | NOT READY |
+| deleteUniverse | TBD | TBD | NOT READY |
+| extGPIO | TBD | TBD | NOT READY |
+| getBridgeInputDelayBeforeBlack | TBD | TBD | NOT READY |
+| getFiles | TBD | TBD | NOT READY |
+| getFile | TBD | TBD | NOT READY |
+| getFPPDmode | TBD | TBD | NOT READY |
+| getFPPstatus | TBD | TBD | NOT READY |
+| getGitOriginLog | TBD | TBD | NOT READY |
+| getInterfaceInfo | TBD | TBD | NOT READY |
+| getPixelnetDMXoutputs | TBD | TBD | NOT READY |
+| getRunningEffects | TBD | TBD | NOT READY |
+| getUniverseReceivedBytes | TBD | TBD | NOT READY |
+| getUniverses | TBD | TBD | NOT READY |
+| getVolume | TBD | TBD | NOT READY |
+| getZip | TBD | TBD | NOT READY |
+| gitStatus | TBD | TBD | NOT READY |
+| installRemoteScript | TBD | TBD | NOT READY |
+| isFPPDrunning | TBD | TBD | NOT READY |
+| moveFile | TBD | TBD | NOT READY |
+| playEffect | TBD | TBD | NOT READY |
+| rebootPi | TBD | TBD | NOT READY |
+| resetGit | TBD | TBD | NOT READY |
+| restartFPPD | TBD | TBD | NOT READY |
+| saveEvent | TBD | TBD | NOT READY |
+| saveUSBDongle | TBD | TBD | NOT READY |
+| setBridgeInputDelayBeforeBlack | TBD | TBD | NOT READY |
+| setFPPDmode | TBD | TBD | NOT READY |
+| setUniverseCount | TBD | TBD | NOT READY |
+| setupExtGPIO | TBD | TBD | NOT READY |
+| setVolume | TBD | TBD | NOT READY |
+| shutdownPi | TBD | TBD | NOT READY |
+| startFPPD | TBD | TBD | NOT READY |
+| startPlaylist | TBD | TBD | NOT READY |
+| stopEffectByName | TBD | TBD | NOT READY |
+| stopEffect | TBD | TBD | NOT READY |
+| stopFPPD | TBD | TBD | NOT READY |
+| stopGracefullyAfterLoop | TBD | TBD | NOT READY |
+| stopGracefully | TBD | TBD | NOT READY |
+| stopNow | TBD | TBD | NOT READY |
+| tailFile | TBD | TBD | NOT READY |
+| triggerEvent | TBD | TBD | NOT READY |
+| upgradeFPPVersion | TBD | TBD | NOT READY |
+| viewReleaseNotes | TBD | TBD | NOT READY |
+| viewRemoteScript | TBD | TBD | NOT READY |
