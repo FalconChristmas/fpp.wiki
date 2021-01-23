@@ -50,7 +50,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setTestMode | POST /api/testmode | NONE| PROPOSED  |
 | getTestMode | GET /api/testmode | NONE| PROPOSED  |
 | setupExtGPIO | POST /api/GPIO/:pin/mode | NONE| PROPOSED |
-| extGPIO | POST /api/GPIO/:pin/ext/:mode | NONE| PROPOSED  |
+| extGPIO | POST /api/GPIO/:pin/ext/ (Mode is value) | NONE| PROPOSED  |
 | getSysInfo | Enhance GET /api/fppd/status| xLights(ALL) | PROPOSED   |
 | getHostNameInfo | Enhance GET /api/fppd/status | NONE| PROPOSED   |
 | clearPersistentNetNames | DELETE /api/network/presisentNames| NONE| PROPOSED  |
@@ -62,17 +62,17 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | Old Endpoint| New End Point | Used Externally by | Status | 
 | --- | --- | --- | --- |
 | changeGitBranch | POST /api/git/branch | TBD | NOT READY |
-| cloneUniverse | TBD | TBD | NOT READY |
-| deleteEffect | TBD | TBD | NOT READY |
-| deleteEvent | TBD | TBD | NOT READY |
-| deleteFile | TBD | TBD | NOT READY |
-| deleteUniverse | TBD | TBD | NOT READY |
-| extGPIO | TBD | TBD | NOT READY |
-| getBridgeInputDelayBeforeBlack | TBD | TBD | NOT READY |
+| cloneUniverse | _Move to GUI_ | TBD | NOT READY |
+| deleteEffect | DELETE /api/effect/:Name | TBD | NOT READY |
+| deleteEvent | DELETE /api/event/:Name | TBD | NOT READY |
+| deleteFile | DELETE /api/media/:Name <br/> DELETE /api/image/:Name <br/> DELETE /api/script/:Name <br/>DELETE /api/logs/:Name| TBD | NOT READY |
+| deleteUniverse | _Move to GUI_ | TBD | NOT READY |
+| extGPIO | POST /api/GPIO/:pin/ext (mode is value) | TBD | NOT READY |
+| getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | TBD | NOT READY |
 | getFiles | TBD | TBD | NOT READY |
 | getFile | TBD | TBD | NOT READY |
-| getFPPDmode | TBD | TBD | NOT READY |
-| getFPPstatus | TBD | TBD | NOT READY |
+| getFPPDmode | GET /api/fppd/status | TBD | NOT READY |
+| getFPPstatus | GET /api/fppd/status | TBD | NOT READY |
 | getGitOriginLog | TBD | TBD | NOT READY |
 | getInterfaceInfo | TBD | TBD | NOT READY |
 | getPixelnetDMXoutputs | TBD | TBD | NOT READY |
