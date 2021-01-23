@@ -5,8 +5,12 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 * **POST** - Create new (or replace full)
 * **DELETE** - Remove record 
 
+## Parameters
+* Required parameters will appear as /api/base/:parm1/:parm2
+* Optional parameters will be implemented as /api/base?parm1=val&parm2=val
+
 ## Conversion Status
-* **NOT READY** : Will be replaced by not designed yet
+* **PROPOSED** : Will be replaced by not designed yet
 * **PROPOSED** : New Endpoint Proposed
 * **DESIGNED** : End point agreed to by dev team but not yet implemented.
 * **API READY** : End point implemented, but UI not updated to use it everywhere.
@@ -31,7 +35,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getFPPstatus | GET /api/fppd/status | MultiSync (<5.0)???| API READY |
 | getSetting|GET /api/settings/:SettingName| NONE| API READY |
 | setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
-| startSequence | GET /api/sequence/:SequenceName/start/ <br/>(_repeat_ is optional param) | NONE| PROPOSED |
+| startSequence | GET /api/sequence/:SequenceName/start <br/>(_repeat_ is optional param) | NONE| PROPOSED |
 | stopSequence | GET /api/sequence/:SequenceName/stop | NONE| PROPOSED |
 | toggleSequencePause | GET /api/sequence/:SequenceName/pause (also /resume) <br/>If if already paused will resume (still a toggle)| NONE| PROPOSED |
 | singleStepSequence| GET /api/sequence/:SequenceName/step <br/>(only valid when paused) | NONE| PROPOSED |
@@ -46,7 +50,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setPluginSetting | POST /api/plugin/:plugin/setting/:key| Plugins | PROPOSED |
 | getPluginJSON | GET /api/plugin/:plugin/json | Plugins | PROPOSED  |
 | setPluginJSON | POST /api/plugin/:plugin/json | Plugins | PROPOSED  |
-| saveScript | POST /api/script/:Name| NONE | PROPOSED |
+| saveScript | POST /api/file/:Name| NONE | PROPOSED |
 | setTestMode | POST /api/testmode | NONE| PROPOSED  |
 | getTestMode | GET /api/testmode | NONE| PROPOSED  |
 | setupExtGPIO | POST /api/GPIOSetup/:pin <br/>(_mode_ is in payload) | NONE| PROPOSED |
@@ -61,52 +65,52 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 ## fppxml.php
 | Old Endpoint| New End Point | Used Externally by | Status | 
 | --- | --- | --- | --- |
-| changeGitBranch | POST /api/git/branch | TBD | PROPOSED |
-| cloneUniverse | _Move to GUI_ | TBD | PROPOSED |
-| deleteEffect | DELETE /api/file/:Name | TBD | PROPOSED |
-| deleteEvent | DELETE /api/event/:Name | TBD | PROPOSED |
-| deleteFile | DELETE /api/file/:Name | TBD | PROPOSED |
-| deleteUniverse | _Move to GUI_ | TBD | PROPOSED |
-| extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | TBD | PROPOSED |
-| getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | TBD | PROPOSED |
-| getFiles | GET /api/files | TBD | PROPOSED |
-| getFile | GET /api/file/:name | TBD | PROPOSED |
-| getFPPDmode | GET /api/fppd/status | TBD | PROPOSED |
-| getFPPstatus | GET /api/fppd/status | TBD | PROPOSED |
-| getGitOriginLog | TBD | TBD | NOT READY |
-| getInterfaceInfo | TBD | TBD | NOT READY |
-| getPixelnetDMXoutputs | TBD | TBD | NOT READY |
-| getRunningEffects | TBD | TBD | NOT READY |
-| getUniverseReceivedBytes | TBD | TBD | NOT READY |
-| getUniverses | TBD | TBD | NOT READY |
-| getVolume | TBD | TBD | NOT READY |
-| getZip | TBD | TBD | NOT READY |
-| gitStatus | TBD | TBD | NOT READY |
-| installRemoteScript | TBD | TBD | NOT READY |
-| isFPPDrunning | TBD | TBD | NOT READY |
-| moveFile | TBD | TBD | NOT READY |
-| playEffect | TBD | TBD | NOT READY |
-| rebootPi | TBD | TBD | NOT READY |
-| resetGit | TBD | TBD | NOT READY |
-| restartFPPD | TBD | TBD | NOT READY |
-| saveEvent | TBD | TBD | NOT READY |
-| saveUSBDongle | TBD | TBD | NOT READY |
-| setBridgeInputDelayBeforeBlack | TBD | TBD | NOT READY |
-| setFPPDmode | TBD | TBD | NOT READY |
-| setUniverseCount | TBD | TBD | NOT READY |
-| setupExtGPIO | TBD | TBD | NOT READY |
-| setVolume | TBD | TBD | NOT READY |
-| shutdownPi | TBD | TBD | NOT READY |
-| startFPPD | TBD | TBD | NOT READY |
-| startPlaylist | TBD | TBD | NOT READY |
-| stopEffectByName | TBD | TBD | NOT READY |
-| stopEffect | TBD | TBD | NOT READY |
-| stopFPPD | TBD | TBD | NOT READY |
-| stopGracefullyAfterLoop | TBD | TBD | NOT READY |
-| stopGracefully | TBD | TBD | NOT READY |
-| stopNow | TBD | TBD | NOT READY |
-| tailFile | TBD | TBD | NOT READY |
-| triggerEvent | TBD | TBD | NOT READY |
-| upgradeFPPVersion | TBD | TBD | NOT READY |
-| viewReleaseNotes | TBD | TBD | NOT READY |
-| viewRemoteScript | TBD | TBD | NOT READY |
+| changeGitBranch | POST /api/git/branch | NONE | PROPOSED |
+| cloneUniverse | _Move to GUI_ | NONE | PROPOSED |
+| deleteEffect | DELETE /api/file/:Name | NONE | PROPOSED |
+| deleteEvent | DELETE /api/event/:Name | NONE | PROPOSED |
+| deleteFile | DELETE /api/file/:Name | NONE | PROPOSED |
+| deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
+| extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
+| getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | PROPOSED |
+| getFiles | GET /api/files | NONE | PROPOSED |
+| getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
+| getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
+| getFPPstatus | GET /api/fppd/status | NONE | PROPOSED |
+| getGitOriginLog | GET /api/git/originLog | NONE | PROPOSED |
+| getInterfaceInfo | GET /api/network/interface/:interface | NONE | PROPOSED |
+| getPixelnetDMXoutputs | GET /api/output/PixelnetDMX | NONE | PROPOSED |
+| getRunningEffects | GET /api/effects/running | NONE | PROPOSED |
+| getUniverseReceivedBytes | GET /api/universes/bytes | NONE | PROPOSED |
+| getUniverses | GET /api/universes/ | NONE | PROPOSED |
+| getVolume |  GET /api/audio/volume | NONE | PROPOSED |
+| getZip | GET /api/files/zip | NONE | PROPOSED |
+| gitStatus | GET /api/git/status | NONE | PROPOSED |
+| installRemoteScript | GET /api/script/install/:category/:filename | NONE | PROPOSED |
+| isFPPDrunning | GET /api/fppd/status | NONE | PROPOSED |
+| moveFile | GET /api/file/:name/rename/:newName | xLights | PROPOSED |
+| playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
+| rebootPi | GET /api/system/reboot | NONE | PROPOSED |
+| resetGit | GET /api/git/reset | NONE | PROPOSED |
+| restartFPPD | GET /api/fppd/restart | xLights(All) | PROPOSED |
+| saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
+| saveUSBDongle | POST /api/settings/:SettingName | NONE | PROPOSED |
+| setBridgeInputDelayBeforeBlack | POST /api/settings/:SettingName | NONE | PROPOSED |
+| setFPPDmode | POST /api/fppd/mode | xLights(All) | PROPOSED |
+| setUniverseCount | _DEPRECATE_ - Move to UI | NONE | PROPOSED |
+| setupExtGPIO | POST /api/GPIOSetup/:pin <br/>(_mode_ is in payload) | NONE | PROPOSED |
+| setVolume | POST /api/audio/volume | NONE | PROPOSED |
+| shutdownPi | GET /api/system/shutdown | NONE | PROPOSED |
+| startFPPD | GET /api/fppd/start | NONE | PROPOSED |
+| startPlaylist | GET /api/playlist/:PlaylistName/start | NONE | PROPOSED |
+| stopEffectByName | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopEffect | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopFPPD | GET /api/fppd/stop | NONE | PROPOSED |
+| stopGracefullyAfterLoop | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopGracefully | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopNow | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
+| triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | PROPOSED |
+| upgradeFPPVersion | GET /api/system/upgradeFPP | NONE | PROPOSED |
+| viewReleaseNotes | GET /api/system/releaseNotes | NONE | PROPOSED |
+| viewRemoteScript | GET /api/script/view/:category/:filename | NONE | PROPOSED |
