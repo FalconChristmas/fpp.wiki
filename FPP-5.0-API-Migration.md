@@ -57,8 +57,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE| PROPOSED  |
 | getSysInfo | Enhance GET /api/fppd/status| xLights(ALL) | PROPOSED   |
 | getHostNameInfo | Enhance GET /api/fppd/status | NONE| PROPOSED   |
-| clearPersistentNetNames | DELETE /api/network/presisentNames| NONE| PROPOSED  |
-| createPersistentNetNames | POST /api/network/presisentNames | NONE| PROPOSED  |
+| clearPersistentNetNames | DELETE /api/network/presisentNames| NONE| COMPLETE  |
+| createPersistentNetNames | POST /api/network/presisentNames | NONE| COMPLETE  |
 
 
 
