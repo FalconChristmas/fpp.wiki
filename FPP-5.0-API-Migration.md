@@ -15,6 +15,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 * **DESIGNED** : End point agreed to by dev team but not yet implemented.
 * **API READY** : End point implemented, but UI not updated to use it everywhere.
 * **COMPLETE** : New Endpoint in Master and FPP Endpoint updated to use it.
+* **KEPT LEGACY** : New Endpoint in Master and FPP Endpoint updated to use it but old API kept for backwards compatibility.
 
 
 ## fppjson.php
@@ -90,7 +91,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | isFPPDrunning | GET /api/fppd/status | NONE | PROPOSED |
 | moveFile | GET /api/file/:name/rename/:newName | xLights | PROPOSED |
 | playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
-| rebootPi | GET /api/system/reboot | NONE | PROPOSED |
+| rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
 | resetGit | GET /api/git/reset | NONE | PROPOSED |
 | restartFPPD | GET /api/fppd/restart | xLights(All) | PROPOSED |
 | saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
