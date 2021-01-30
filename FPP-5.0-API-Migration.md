@@ -78,7 +78,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
 | getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
 | getFPPstatus | GET /api/fppd/status | NONE | PROPOSED |
-| getGitOriginLog | GET /api/git/originLog | NONE | PROPOSED |
+| getGitOriginLog | GET /api/git/originLog | NONE | COMPLETE |
 | getInterfaceInfo | GET /api/network/interface/:interface | NONE | PROPOSED |
 | getPixelnetDMXoutputs | GET /api/output/PixelnetDMX | NONE | PROPOSED |
 | getRunningEffects | GET /api/effects/running | NONE | PROPOSED |
