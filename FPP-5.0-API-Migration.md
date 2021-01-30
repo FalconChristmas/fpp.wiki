@@ -66,7 +66,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 ## fppxml.php
 | Old Endpoint| New End Point | Used Externally by | Status | 
 | --- | --- | --- | --- |
-| changeGitBranch | POST /api/git/branch | NONE | PROPOSED |
+| changeGitBranch | Use changebranch.php instead| NONE | COMPLETE |
 | cloneUniverse | _Move to GUI_ | NONE | PROPOSED |
 | deleteEffect | DELETE /api/file/:Name | NONE | PROPOSED |
 | deleteEvent | DELETE /api/event/:Name | NONE | PROPOSED |
