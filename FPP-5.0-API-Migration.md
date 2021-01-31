@@ -86,7 +86,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getUniverses | GET /api/universes/ | NONE | PROPOSED |
 | getVolume |  GET /api/audio/volume | NONE | PROPOSED |
 | getZip | GET /api/files/zip | NONE | PROPOSED |
-| gitStatus | GET /api/git/status | NONE | PROPOSED |
+| gitStatus | GET /api/git/status | NONE | COMPLETE |
 | installRemoteScript | GET /api/script/install/:category/:filename | NONE | PROPOSED |
 | isFPPDrunning | GET /api/fppd/status | NONE | PROPOSED |
 | moveFile | GET /api/file/:name/rename/:newName | xLights | PROPOSED |
