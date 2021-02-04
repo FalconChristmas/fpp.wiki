@@ -92,7 +92,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | moveFile | GET /api/file/:name/rename/:newName | xLights | PROPOSED |
 | playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
 | rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
-| resetGit | GET /api/git/reset | NONE | PROPOSED |
+| resetGit | GET /api/git/reset | NONE | COMPLETE |
 | restartFPPD | GET /api/fppd/restart | xLights(All) | PROPOSED |
 | saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
 | saveUSBDongle | POST /api/settings/:SettingName | NONE | PROPOSED |
