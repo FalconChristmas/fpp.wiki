@@ -73,7 +73,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | deleteFile | DELETE /api/file/:Name | NONE | PROPOSED |
 | deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
-| getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | PROPOSED |
+| getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
 | getFiles | GET /api/files | NONE | PROPOSED |
 | getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
 | getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
@@ -96,7 +96,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | restartFPPD | GET /api/fppd/restart | xLights(All) | PROPOSED |
 | saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
 | saveUSBDongle | POST /api/settings/:SettingName | NONE | PROPOSED |
-| setBridgeInputDelayBeforeBlack | POST /api/settings/:SettingName | NONE | PROPOSED |
+| setBridgeInputDelayBeforeBlack | PUT /api/settings/:SettingName | NONE | COMPLETE |
 | setFPPDmode | POST /api/fppd/mode | xLights(All) | PROPOSED |
 | setUniverseCount | _DEPRECATE_ - Move to UI | NONE | PROPOSED |
 | setupExtGPIO | POST /api/GPIOSetup/:pin <br/>(_mode_ is in payload) | NONE | PROPOSED |
