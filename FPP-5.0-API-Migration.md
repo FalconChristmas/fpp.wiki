@@ -74,7 +74,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
 | getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
-| getFiles | GET /api/files | NONE | PROPOSED |
+| getFiles | GET /api/files/:type | NONE | COMPLETE |
 | getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
 | getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
 | getFPPstatus | GET /api/fppd/status | NONE | PROPOSED |
