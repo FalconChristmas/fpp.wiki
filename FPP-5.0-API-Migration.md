@@ -68,9 +68,9 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | --- | --- | --- | --- |
 | changeGitBranch | Use changebranch.php instead| NONE | COMPLETE |
 | cloneUniverse | _Move to GUI_ | NONE | PROPOSED |
-| deleteEffect | DELETE /api/file/:Name | NONE | PROPOSED |
+| deleteEffect | DELETE /api/file/:Name | NONE | COMPLETE |
 | deleteEvent | DELETE /api/event/:Name | NONE | PROPOSED |
-| deleteFile | DELETE /api/file/:Name | NONE | PROPOSED |
+| deleteFile | DELETE /api/file/:DirName/:Name | NONE | COMPLETE |
 | deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
 | getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
