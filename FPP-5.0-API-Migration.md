@@ -76,7 +76,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
 | getFiles | GET /api/files/:type | NONE | COMPLETE |
 | getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
-| getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
+| getFPPDmode | GET api/settings/fppMode | NONE | COMPLETE |
 | getFPPstatus | GET /api/fppd/status | NONE | PROPOSED |
 | getGitOriginLog | GET /api/git/originLog | NONE | COMPLETE |
 | getInterfaceInfo | GET /api/network/interface/:interface | NONE | PROPOSED |
