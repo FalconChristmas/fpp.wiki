@@ -75,7 +75,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
 | getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
 | getFiles | GET /api/files/:type | NONE | COMPLETE |
-| getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
+| getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
 | getFPPDmode | GET /api/fppd/status | NONE | PROPOSED |
 | getFPPstatus | GET /api/fppd/status | NONE | PROPOSED |
 | getGitOriginLog | GET /api/git/originLog | NONE | COMPLETE |
@@ -110,7 +110,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | stopGracefullyAfterLoop | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopGracefully | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopNow | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
-| tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | PROPOSED |
+| tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
 | triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | PROPOSED |
 | upgradeFPPVersion | GET /api/system/upgradeFPP | NONE | PROPOSED |
 | viewReleaseNotes | GET /api/system/releaseNotes | NONE | PROPOSED |
