@@ -93,7 +93,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
 | rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
 | resetGit | GET /api/git/reset | NONE | COMPLETE |
-| restartFPPD | GET /api/fppd/restart | xLights(All) | KEPT LEGACY |
+| restartFPPD | GET /api/fppd/restart | xLights(All), Multisync | KEPT LEGACY |
 | saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
 | saveUSBDongle | POST /api/settings/:SettingName | NONE | PROPOSED |
 | setBridgeInputDelayBeforeBlack | PUT /api/settings/:SettingName | NONE | COMPLETE |
