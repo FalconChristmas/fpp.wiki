@@ -112,6 +112,6 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | stopNow | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
 | triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | PROPOSED |
-| upgradeFPPVersion | GET /api/system/upgradeFPP | NONE | PROPOSED |
+| upgradeFPPVersion | _DEPRECATED_ - replaced by upgradefpp.php | NONE | COMPLETE |
 | viewReleaseNotes | GET /api/system/releaseNotes/:version | NONE | COMPLETE |
 | viewRemoteScript | GET /api/script/view/:category/:filename | NONE | PROPOSED |
