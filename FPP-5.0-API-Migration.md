@@ -107,11 +107,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | stopEffectByName | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopEffect | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopFPPD | GET /api/fppd/stop | NONE | COMPLETE |
-| stopGracefullyAfterLoop | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
-| stopGracefully | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
-| stopNow | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopGracefullyAfterLoop | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
+| stopGracefully | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
+| stopNow | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
 | triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | PROPOSED |
 | upgradeFPPVersion | GET /api/system/upgradeFPP | NONE | PROPOSED |
-| viewReleaseNotes | GET /api/system/releaseNotes | NONE | PROPOSED |
+| viewReleaseNotes | GET /api/system/releaseNotes/:version | NONE | COMPLETE |
 | viewRemoteScript | GET /api/script/view/:category/:filename | NONE | PROPOSED |
