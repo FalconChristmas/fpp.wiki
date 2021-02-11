@@ -23,8 +23,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | --- | --- | --- | --- |
 | getOutputProcessors | GET /api/outputProcessors| NONE | PROPOSED|
 | setOutputProcessors | POST /api/outputProcessors (still full JSON) | NONE | PROPOSED |
-| getChannelOutputs | GET /api/channelOutputs | xLights (ALL) | PROPOSED |
-| setChannelOutputs | POST /api/channelOutputs (still full JSON) | xLights (ALL) | PROPOSED |
+| getChannelOutputs | GET /api/channel/output | xLights (ALL) | PROPOSED |
+| setChannelOutputs | POST /api/channel/output (still full JSON) | xLights (ALL) | PROPOSED |
 | setUniverses | Remove? Not sure why this can't be UI only| NONE | PROPOSED |
 | getDNSInfo | GET /api/network/dns | NONE | PROPOSED  |
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
@@ -82,7 +82,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getInterfaceInfo | DROP -- Never Used | NONE | COMPLETE |
 | getPixelnetDMXoutputs | GET /api/output/PixelnetDMX | NONE | PROPOSED |
 | getRunningEffects | GET /api/effects/running | NONE | PROPOSED |
-| getUniverseReceivedBytes | GET /api/universes/bytes | NONE | PROPOSED |
+| getUniverseReceivedBytes | GET /api/channel/input/stats | NONE | PROPOSED |
 | getUniverses | GET /api/universes/ | NONE | PROPOSED |
 | getVolume |  GET /api/fppd/status| NONE | COMPLETE |
 | getZip | GET /api/files/zip/:DirName | NONE | COMPLETE |
