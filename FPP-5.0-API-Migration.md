@@ -95,7 +95,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | resetGit | GET /api/git/reset | NONE | COMPLETE |
 | restartFPPD | GET /api/fppd/restart | xLights(All), Multisync | KEPT LEGACY |
 | saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
-| saveUSBDongle | POST /api/settings/:SettingName | NONE | PROPOSED |
+| saveUSBDongle | POST /api/settings/:SettingName | NONE | COMPLETE |
 | setBridgeInputDelayBeforeBlack | PUT /api/settings/:SettingName | NONE | COMPLETE |
 | setFPPDmode | POST api/settings/fppMode | xLights(All), Multisync | KEPT LEGACY |
 | setUniverseCount | _DEPRECATE_ - Move to UI | NONE | PROPOSED |
