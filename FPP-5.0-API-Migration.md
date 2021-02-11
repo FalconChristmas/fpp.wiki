@@ -89,7 +89,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | gitStatus | GET /api/git/status | NONE | COMPLETE |
 | installRemoteScript | GET /api/script/install/:category/:filename | NONE | PROPOSED |
 | isFPPDrunning | GET /api/fppd/status | NONE | PROPOSED |
-| moveFile | GET /api/file/move/:fileName | xLights | COMPLETE |
+| moveFile | GET /api/file/move/:fileName | xLights | KEPT LEGACY |
 | playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
 | rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
 | resetGit | GET /api/git/reset | NONE | COMPLETE |
