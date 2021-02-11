@@ -72,7 +72,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | deleteEvent | DELETE /api/event/:Name | NONE | PROPOSED |
 | deleteFile | DELETE /api/file/:DirName/:Name | NONE | COMPLETE |
 | deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
-| extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE | PROPOSED |
+| extGPIO |  _DEPRECATED_ - Use Command_ | NONE | COMPLETE |
 | getBridgeInputDelayBeforeBlack | GET /api/settings/:SettingName | NONE | COMPLETE |
 | getFiles | GET /api/files/:type | NONE | COMPLETE |
 | getFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
@@ -99,7 +99,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setBridgeInputDelayBeforeBlack | PUT /api/settings/:SettingName | NONE | COMPLETE |
 | setFPPDmode | POST api/settings/fppMode | xLights(All), Multisync | KEPT LEGACY |
 | setUniverseCount | _DEPRECATE_ - Move to UI | NONE | PROPOSED |
-| setupExtGPIO | POST /api/GPIOSetup/:pin <br/>(_mode_ is in payload) | NONE | PROPOSED |
+| setupExtGPIO | _DEPRECATED_ - Use Command_| NONE | COMPLETE |
 | setVolume | POST /api/audio/volume | NONE | PROPOSED |
 | shutdownPi | GET /api/system/shutdown | Multisync | KEPT LEGACY |
 | startFPPD | GET /api/system/fppd/start | NONE | COMPLETE |
