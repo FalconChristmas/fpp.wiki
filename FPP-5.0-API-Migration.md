@@ -100,7 +100,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setFPPDmode | POST api/settings/fppMode | xLights(All), Multisync | KEPT LEGACY |
 | setUniverseCount | _DEPRECATE_ - Move to UI | NONE | PROPOSED |
 | setupExtGPIO | _DEPRECATED_ - Use Command_| NONE | COMPLETE |
-| setVolume | POST /api/audio/volume | NONE | PROPOSED |
+| setVolume | POST /api/system/volume | NONE | COMPLETE |
 | shutdownPi | GET /api/system/shutdown | Multisync | KEPT LEGACY |
 | startFPPD | GET /api/system/fppd/start | NONE | COMPLETE |
 | startPlaylist | POST /api/command | NONE | COMPLETE |
