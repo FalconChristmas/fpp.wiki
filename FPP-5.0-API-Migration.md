@@ -103,7 +103,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setVolume | POST /api/audio/volume | NONE | PROPOSED |
 | shutdownPi | GET /api/system/shutdown | Multisync | KEPT LEGACY |
 | startFPPD | GET /api/system/fppd/start | NONE | COMPLETE |
-| startPlaylist | GET /api/playlist/:PlaylistName/start | NONE | PROPOSED |
+| startPlaylist | POST /api/command | NONE | COMPLETE |
 | stopEffectByName | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopEffect | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
 | stopFPPD | GET /api/fppd/stop | NONE | COMPLETE |
