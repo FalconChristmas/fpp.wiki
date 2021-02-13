@@ -21,8 +21,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 ## fppjson.php
 | Old Endpoint| New End Point | Used Externally by | Status | 
 | --- | --- | --- | --- |
-| getOutputProcessors | GET /api/outputProcessors| NONE | PROPOSED|
-| setOutputProcessors | POST /api/outputProcessors (still full JSON) | NONE | PROPOSED |
+| getOutputProcessors | GET /api/channel/output/processors | NONE | COMPLETE|
+| setOutputProcessors | POST /api/channel/output/processors | NONE | COMPLETE |
 | getChannelOutputs | GET /api/channel/output | xLights (ALL) | PROPOSED |
 | setChannelOutputs | POST /api/channel/output (still full JSON) | xLights (ALL) | PROPOSED |
 | setUniverses | Remove? Not sure why this can't be UI only| NONE | PROPOSED |
