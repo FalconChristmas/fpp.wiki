@@ -81,7 +81,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getGitOriginLog | GET /api/git/originLog | NONE | COMPLETE |
 | getInterfaceInfo | DROP -- Never Used | NONE | COMPLETE |
 | getPixelnetDMXoutputs | GET /api/output/PixelnetDMX | NONE | PROPOSED |
-| getRunningEffects | GET /api/effects/running | NONE | PROPOSED |
+| getRunningEffects | GET api/fppd/effects | NONE | PROPOSED |
 | getUniverseReceivedBytes | GET /api/channel/input/stats | NONE | PROPOSED |
 | getUniverses | GET /api/universes/ | NONE | PROPOSED |
 | getVolume |  GET /api/fppd/status| NONE | COMPLETE |
@@ -90,7 +90,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | installRemoteScript | GET /api/script/install/:category/:filename | NONE | COMPLETE |
 | isFPPDrunning | GET /api/fppd/status | NONE | PROPOSED |
 | moveFile | GET /api/file/move/:fileName | xLights | KEPT LEGACY |
-| playEffect | DEPRECATED - Use Command API | NONE | PROPOSED |
+| playEffect | DEPRECATED - Use Command API | NONE | COMPLETE |
 | rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
 | resetGit | GET /api/git/reset | NONE | COMPLETE |
 | restartFPPD | GET /api/fppd/restart | xLights(All), Multisync | KEPT LEGACY |
@@ -104,8 +104,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | shutdownPi | GET /api/system/shutdown | Multisync | KEPT LEGACY |
 | startFPPD | GET /api/system/fppd/start | NONE | COMPLETE |
 | startPlaylist | POST /api/command | NONE | COMPLETE |
-| stopEffectByName | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
-| stopEffect | _DEPRECATE_ - Use Commands API | NONE | PROPOSED |
+| stopEffectByName | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
+| stopEffect | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | stopFPPD | GET /api/fppd/stop | NONE | COMPLETE |
 | stopGracefullyAfterLoop | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | stopGracefully | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
