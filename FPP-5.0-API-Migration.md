@@ -69,7 +69,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | changeGitBranch | Use changebranch.php instead| NONE | COMPLETE |
 | cloneUniverse | _Move to GUI_ | NONE | PROPOSED |
 | deleteEffect | DELETE /api/file/:Name | NONE | COMPLETE |
-| deleteEvent | DELETE /api/event/:Name | NONE | PROPOSED |
+| deleteEvent | _DEPRECATED_ | NONE | COMPLETE |
 | deleteFile | DELETE /api/file/:DirName/:Name | NONE | COMPLETE |
 | deleteUniverse | _Move to GUI_ | NONE | PROPOSED |
 | extGPIO |  _DEPRECATED_ - Use Command_ | NONE | COMPLETE |
@@ -94,7 +94,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | rebootPi | GET /api/system/reboot | MultiSync | KEPT LEGACY |
 | resetGit | GET /api/git/reset | NONE | COMPLETE |
 | restartFPPD | GET /api/fppd/restart | xLights(All), Multisync | KEPT LEGACY |
-| saveEvent | POST /api/event/:major/:minor | NONE | PROPOSED |
+| saveEvent | _DEPRECATED_ | NONE | COMPLETE |
 | saveUSBDongle | POST /api/settings/:SettingName | NONE | COMPLETE |
 | setBridgeInputDelayBeforeBlack | PUT /api/settings/:SettingName | NONE | COMPLETE |
 | setFPPDmode | POST api/settings/fppMode | xLights(All), Multisync | KEPT LEGACY |
@@ -111,7 +111,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | stopGracefully | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | stopNow | _DEPRECATE_ - Use Commands API | NONE | COMPLETE |
 | tailFile | GET /api/file/:name </br> _tail_ is optional parameter | NONE | COMPLETE |
-| triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | PROPOSED |
+| triggerEvent | _DEPRECATE_ - Use Commands API | xLights(all) | COMPLETE |
 | upgradeFPPVersion | _DEPRECATED_ - replaced by upgradefpp.php | NONE | COMPLETE |
 | viewReleaseNotes | GET /api/system/releaseNotes/:version | NONE | COMPLETE |
 | viewRemoteScript | GET /api/scripts/viewRemote/:category/:filename | NONE | COMPLETE |
