@@ -23,8 +23,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | --- | --- | --- | --- |
 | getOutputProcessors | GET /api/channel/output/processors | NONE | COMPLETE|
 | setOutputProcessors | POST /api/channel/output/processors | NONE | COMPLETE |
-| getChannelOutputs | GET /api/channel/output | xLights (ALL) | PROPOSED |
-| setChannelOutputs | POST /api/channel/output (still full JSON) | xLights (ALL) | PROPOSED |
+| getChannelOutputs | GET /api/channel/output/:file | xLights (ALL) | KEPT LEGACY |
+| setChannelOutputs | POST /api/channel/output/:file | xLights (ALL) | KEPT LEGACY |
 | setUniverses | Remove? Not sure why this can't be UI only| NONE | PROPOSED |
 | getDNSInfo | GET /api/network/dns | NONE | PROPOSED  |
 | setDNSInfo | POST /api/network/dns | NONE| PROPOSED |
