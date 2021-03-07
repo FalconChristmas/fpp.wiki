@@ -34,8 +34,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | setInterfaceInfo| POST /api/network/interface/:interface | NONE| COMPLETE  |
 | getFPPSystems | Merge with Existing GET /api/fppd/multiSyncSystems | xLights (ALL), MultiSync (<5.0)| KEPT LEGACY |
 | getFPPstatus | GET api/system/status | MultiSync (<5.0)???| KEPT LEGACY |
-| getSetting|GET /api/settings/:SettingName| NONE| API READY |
-| setSetting| POST /api/settings/:SettingName| xLights (ALL)| PROPOSED |
+| getSetting|GET /api/settings/:SettingName| NONE| COMPLETE |
+| setSetting| POST /api/settings/:SettingName| xLights (ALL)| COMPLETE |
 | startSequence | GET /api/sequence/:SequenceName/start <br/>(_repeat_ is optional param) | NONE| PROPOSED |
 | stopSequence | GET /api/sequence/:SequenceName/stop | NONE| PROPOSED |
 | toggleSequencePause | GET /api/sequence/:SequenceName/pause (also /resume) <br/>If if already paused will resume (still a toggle)| NONE| PROPOSED |
