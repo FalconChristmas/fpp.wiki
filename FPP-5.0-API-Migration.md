@@ -52,8 +52,8 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getPluginJSON | GET /api/plugin/:plugin/json | Plugins | PROPOSED  |
 | setPluginJSON | POST /api/plugin/:plugin/json | Plugins | PROPOSED  |
 | saveScript | POST /api/file/:Name| NONE | PROPOSED |
-| setTestMode | POST /api/testmode | NONE| PROPOSED  |
-| getTestMode | GET /api/testmode | NONE| PROPOSED  |
+| setTestMode | POST /api/testmode | NONE| COMPLETE  |
+| getTestMode | GET /api/testmode | NONE| COMPLETE  |
 | setupExtGPIO | POST /api/GPIOSetup/:pin <br/>(_mode_ is in payload) | NONE| PROPOSED |
 | extGPIO | POST /api/GPIO/:pin <br/>(_mode_ and _value_ in payload) | NONE| PROPOSED  |
 | getSysInfo | Enhance GET /api/fppd/status| xLights(ALL), MultiSync | PROPOSED   |
