@@ -36,11 +36,11 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | getFPPstatus | GET api/system/status | MultiSync (<5.0)???| KEPT LEGACY |
 | getSetting|GET /api/settings/:SettingName| NONE| COMPLETE |
 | setSetting| POST /api/settings/:SettingName| xLights (ALL)| COMPLETE |
-| startSequence | GET /api/sequence/:SequenceName/start <br/>(_repeat_ is optional param) | NONE| PROPOSED |
-| stopSequence | GET /api/sequence/:SequenceName/stop | NONE| PROPOSED |
-| toggleSequencePause | GET /api/sequence/:SequenceName/pause (also /resume) <br/>If if already paused will resume (still a toggle)| NONE| PROPOSED |
-| singleStepSequence| GET /api/sequence/:SequenceName/step <br/>(only valid when paused) | NONE| PROPOSED |
-| singleStepSequenceBack| GET /api/sequence/:SequenceName/stepback <br/>(only valid when paused)| NONE| PROPOSED |
+| startSequence | GET /api/sequence/:SequenceName/start/:startSecond | NONE| COMPLETE |
+| stopSequence | GET /api//sequence/current/stop | NONE| COMPLETE |
+| toggleSequencePause | GET /api/sequence/current/togglePause | NONE| COMPLETE |
+| singleStepSequence| GET /api/sequence/current/step | NONE| COMPLETE |
+| singleStepSequenceBack| GET /api/sequence/current/stepBack| NONE| COMPLETE |
 | getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName<br/> _mergeSubs_ and _fromMemory_ are options| NONE| PROPOSED  |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| PROPOSED  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| PROPOSED  |
