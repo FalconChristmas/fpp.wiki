@@ -41,7 +41,7 @@ With FPP 5.0, the FPP will be deprecating the fppjson.php and fppxml.php APIs.  
 | toggleSequencePause | GET /api/sequence/current/togglePause | NONE| COMPLETE |
 | singleStepSequence| GET /api/sequence/current/step | NONE| COMPLETE |
 | singleStepSequenceBack| GET /api/sequence/current/stepBack| NONE| COMPLETE |
-| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName<br/> _mergeSubs_ and _fromMemory_ are options| NONE| PROPOSED  |
+| getPlayListEntries | Enhance Existing GET /api/playlist/:PlaylistName<br/> _mergeSubs_ as new Option| NONE| COMPLETE  |
 | getSequenceInfo | Enhance GET /api/sequence/:SequenceName/meta | NONE| COMPLETE  |
 | getMediaDuration | Existing GET /media/:MediaName/duration | NONE| COMPLETE  |
 | getFileSize|GET /media/:MediaName/meta<br/>(May return more than size)| NONE| COMPLETE |
