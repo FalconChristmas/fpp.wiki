@@ -739,6 +739,113 @@ private:
 
 ---
 
+## Priority 9: Web UI Layer (Medium Impact, Medium Effort)
+
+### 9.1 Modernize PHP Backend
+
+**Current Issues:**
+- PHP 7.x with legacy code patterns
+- Limonade micro-framework (2009) - unmaintained
+- Mixed concerns in `www/common.php`
+- No type safety
+- Global state (`$settings`, `$pluginSettings`)
+
+**Recommendations:**
+```php
+// Before
+function ReadSettingFromFile($settingName, $plugin = "") {
+    global $settingsFile;
+    global $settings;
+    $filename = $settingsFile;
+    // ... file reading ...
+}
+
+// After
+class SettingsRepository {
+    public function __construct(private string $settingsFile) {}
+    
+    public function get(string $name): ?string {
+        $settings = $this->load();
+        return $settings[$name] ?? null;
+    }
+    
+    public function set(string $name, string $value): void {
+        $settings = $this->load();
+        $settings[$name] = $value;
+        $this->save($settings);
+    }
+    
+    private function load(): array {
+        $lines = file($this->settingsFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+        return array_map(fn($line) => explode('=', $line, 2), $lines);
+    }
+}
+```
+
+**Benefits:**
+- Type safety
+- Testability
+- Modern PHP (8.x)
+- Better IDE support
+
+### 9.2 API Layer Refactoring
+
+**Current Issues:**
+- Controllers embedded in `www/api/controllers/`
+- No clear API versioning
+- Inconsistent response formats
+- No authentication for some endpoints
+
+**Recommendations:**
+```
+www/
+  api/
+    v1/
+      controllers/
+      middleware/
+      responses/
+    v2/
+      controllers/
+```
+
+**Benefits:**
+- Versioned APIs
+- Cleaner separation
+- Better security
+
+### 9.3 Frontend Modernization
+
+**Current Issues:**
+- jQuery + Bootstrap 3 (2016)
+- Server-side rendering
+- No component architecture
+
+**Recommendations:**
+- Progressive enhancement to SPA
+- Vue.js or React for complex UIs
+- RESTful API backend
+- WebSockets for real-time updates
+
+**Benefits:**
+- Better UX
+- Faster interactions
+- Mobile-friendly
+
+### 9.4 Security Hardening
+
+**Current Issues:**
+- Limited input validation
+- Some endpoints unauthenticated
+- File operations with user input
+
+**Recommendations:**
+- CSRF protection
+- Input validation
+- Rate limiting
+- Audit logging
+
+---
+
 ## Priority 10: Platform Support (Low Impact, Medium Effort)
 
 ### 10.1 Abstract Platform Detection
@@ -826,7 +933,7 @@ if (Platform::getType() == Platform::Type::RaspberryPi) {
 | 6 | Documentation | Medium | Low | Weeks 1-2 |
 | 7 | Configuration System | Medium | Low | Weeks 1-2 |
 | 8 | Plugin System | Medium | Medium | Weeks 13-14 |
-| 9 | Performance | Medium | High | Weeks 5-8 |
+| 9 | Web UI Layer | Medium | Medium | Weeks 15-16 |
 | 10 | Platform Support | Low | Medium | Weeks 1-2 |
 
 ---
