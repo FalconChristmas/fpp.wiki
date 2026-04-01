@@ -589,6 +589,107 @@ signal(SIGTERM, exit_handler)
 
 ---
 
+## Web UI Layer
+
+**Technology Stack:**
+- **PHP 7.x** - Server-side rendering
+- **Limonade** - Micro-framework (v0.5.0) for routing
+- **Bootstrap 3.x** - UI framework
+- **jQuery** - DOM manipulation
+- **jQuery TableSorter** - Table sorting/filtering
+- **ZeroClipboard** - Clipboard functionality
+- **Zebra_Pin** - Sticky positioning
+
+**Directory Structure:**
+```
+www/
+  api/
+    controllers/     # 25 API controllers (REST-like)
+    lib/             # Limonade framework, custom libs
+  common/            # Shared PHP utilities
+  help/              # Help pages
+  images/            # Static assets
+  jquery/            # jQuery plugins
+  media/             # Dynamic content
+  phpqrcode/         # QR code generation
+```
+
+**API Controllers (25 total):**
+| Controller | Purpose |
+|------------|---------|
+| `backups.php` | Backup/restore management |
+| `cape.php` | Hardware cape configuration |
+| `channel.php` | Channel output configuration |
+| `configfile.php` | Config file management |
+| `email.php` | Email settings |
+| `effects.php` | Effect configuration |
+| `events.php` | Event triggers |
+| `files.php` | File operations |
+| `git.php` | Git version control |
+| `help.php` | Help content |
+| `media.php` | Media library |
+| `network.php` | Network configuration |
+| `options.php` | System options |
+| `playlist.php` | Playlist management |
+| `plugin.php` | Plugin management |
+| `proxies.php` | Proxy configuration |
+| `schedule.php` | Schedule management |
+| `scripts.php` | Script browser |
+| `sequence.php` | Sequence management |
+| `settings.php` | Settings management |
+| `stats.php` | Statistics |
+| `system.php` | System operations |
+| `testmode.php` | Test patterns |
+
+**Key Files:**
+- `www/config.php` - Configuration, media directory, settings
+- `www/common.php` - Shared utilities ( ScrubFile, ReadSettingFromFile)
+- `www/index.php` - Main dashboard page
+
+**Settings System:**
+```php
+// www/config.php
+$settingsFile = $mediaDirectory . "/settings";  // /media/settings
+
+// Key-value store loaded at runtime
+$settings = array();
+$settings['fppMode'] = "player";
+
+// Helper function
+function GetSettingValue($setting, $default = '', $prefix = '', $suffix = '') {
+    global $settings;
+    if (isset($settings[$setting]) && $settings[$setting] != '') {
+        return $prefix . $settings[$setting] . $suffix;
+    }
+    return $default;
+}
+```
+
+**API Pattern:**
+```php
+// www/api/controllers/sequence.php
+require_once '../common.php';
+require_once '../../common/settings.php';
+
+function sequence_GetInfo() {
+    global $sequence;
+    $info = array();
+    $info['filename'] = $sequence->m_seqFilename;
+    $info['elapsed'] = $sequence->m_seqMSElapsed;
+    return $info;
+}
+```
+
+**UI Components:**
+- Dashboard with playlist, player controls, sync stats
+- Settings pages (input, output, playback, system, email, logs, privacy)
+- Configuration editors (channel outputs, models, command presets)
+- File browser
+- Script browser
+- Help system
+
+---
+
 ## Configuration System
 
 ### Configuration Files
