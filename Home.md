@@ -1,2 +1,4 @@
 # Key Pages
-* [FPP-5.0-API-Migration](FPP-5.0-API-Migration)
+* [Architecture](Architecture)
+* [Architectural-Diagrams](Architectural-Diagrams)
+* [Suggested-Improvements](Suggested-Improvements)
