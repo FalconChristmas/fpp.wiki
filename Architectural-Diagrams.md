@@ -652,4 +652,65 @@
 
 ---
 
+## Web UI Layer Architecture
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          Web UI Layer (www/)                                    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                               │
+│   Technology Stack:                                                           │
+│   - PHP 7.x with Limonade micro-framework (v0.5.0)                           │
+│   - Bootstrap 3.x for UI                                                      │
+│   - jQuery for DOM manipulation                                               │
+│   - jQuery TableSorter for tables                                             │
+│                                                                               │
+│   Directory Structure:                                                        │
+│   www/                                                                          │
+│     api/                                                                        │
+│       controllers/     (25 REST-like controllers)                            │
+│       lib/             (Limonade framework, custom libs)                     │
+│     common/            (Shared PHP utilities)                                │
+│     help/              (Help pages)                                          │
+│     images/            (Static assets)                                       │
+│     jquery/            (jQuery plugins)                                      │
+│     media/             (Dynamic content)                                     │
+│                                                                               │
+│   API Controllers:                                                            │
+│   ┌──────────────┬──────────────┬──────────────┬──────────────┐            │
+│   │ backups.php  │ cape.php     │ channel.php  │ configfile.php│            │
+│   │ email.php    │ effects.php  │ events.php   │ files.php     │            │
+│   │ git.php      │ help.php     │ media.php    │ network.php   │            │
+│   │ options.php  │ playlist.php │ plugin.php   │ proxies.php   │            │
+│   │ schedule.php │ scripts.php  │ sequence.php │ settings.php  │            │
+│   │ stats.php    │ system.php   │ testmode.php │               │            │
+│   └──────────────┴──────────────┴──────────────┴──────────────┘            │
+│                                                                               │
+│   Key Files:                                                                  │
+│   - www/config.php      - Configuration, media directory, settings          │
+│   - www/common.php      - Shared utilities (ScrubFile, ReadSettingFromFile) │
+│   - www/index.php       - Main dashboard page                               │
+│                                                                               │
+│   Settings System:                                                            │
+│   - Key-value store in /media/settings                                      │
+│   - Loaded at runtime into $settings array                                  │
+│   - Helper: GetSettingValue($name, $default, $prefix, $suffix)              │
+│                                                                               │
+│   API Pattern:                                                                │
+│   - Function names match HTTP endpoints (e.g., sequence_GetInfo())         │
+│   - Return arrays as JSON responses                                         │
+│   - Integrated with CommandManager                                          │
+│                                                                               │
+│   UI Pages:                                                                   │
+│   - Dashboard (playlist, player controls, sync stats)                       │
+│   - Settings pages (input, output, playback, system, email, logs)          │
+│   - Configuration editors (channel outputs, models, presets)               │
+│   - File browser, script browser, help system                               │
+│                                                                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
 *Generated: 2026-04-01*
+
