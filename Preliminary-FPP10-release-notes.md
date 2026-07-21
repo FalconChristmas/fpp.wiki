@@ -20,9 +20,6 @@
   - Audio card presence monitoring, USB bandwidth checks, and matching UI warnings
 - **Redesigned Plugin Manager**
   - New grid/category view with plugin icons, popularity, and improved search (name, author, description)
-  - Automatic installation of plugin dependencies with hardened `apt` handling and package-owner tracking
-  - Python dependency support via `pipx`/`uv`
-  - Support for installing private plugins using GitHub credentials
   - Plugin RAM/CPU resource hints, per-version update control, and plugin-provided "check for updates"/update actions
   - Unified `plugin.log` and a prompt to reinstall plugins after an OS upgrade
 - **Redesigned Network Settings**
@@ -30,6 +27,8 @@
   - Seamless migration to systemd-networkd
   - Improved IPv6 handling; link-local and other local addresses hidden in the UI
   - WiFi scanning/management moved to modern `iw`/`nl80211` tools
+- **Redesigned System Upgrade Page**
+
 - UI Enhancements
   - Dark mode support across the entire UI
   - Front-end modernized: `bootstrap-table` replaces `tablesorter`, jQuery 4.x, FontAwesome 7.x, Bootstrap 5.3.8
@@ -69,7 +68,7 @@
   - WLED-Native discovery API and a simple overlay UI that WLED-Native can drive
   - WLED audio-reactive networking and additional ported WLED FX effects
   - RGBW support in Pixel Overlay Model systems
-- New features for Developers
+- Backend Improvements
   - HTTP layer moved from `libhttpserver` to the `drogon` framework
   - Distributed compilation via `distcc`/`nocc` (offload builds from a slow BBB/Pi Zero to a fast Pi 5)
   - Playwright UI testing, a Dev Container, and Docker matrix (amd64/arm64) builds
@@ -81,6 +80,8 @@
 - Due to the upgrade from Debian 12 to Debian 13, many libraries have been upgraded to new versions. Some incompatibilities are expected, primarily with plugins. Most plugins will need to be updated/reinstalled.
 - An **"OS Level" upgrade is required** — there is no in-place software-only update from FPP 9.x.
 - **New 64-bit Raspberry Pi images.** Switching between 32-bit and 64-bit is **not** supported by an in-place OS upgrade — moving a 64-bit capable Pi to the 64-bit image requires flashing a fresh image (back up your config first).
+
+
 - The **VLC and SDL media backends have been removed** and replaced by GStreamer/PipeWire.
 - The **`rpi_ws281x` driver has been dropped**; Raspberry Pi string outputs now use DPIPixels.
 - The **"FPD" dongle / PixelNet output has been removed** (it was deprecated in 9.0).
@@ -88,31 +89,28 @@
 - Time sync now uses `chrony` instead of `ntpsec`.
 - Only **in-kernel WiFi drivers** are included; some older USB WiFi adapters may no longer work.
 
-# Upgrade Instructions
+  ## Upgrading to FPP10
 
-Due to incompatibilities with the libraries and versions in Debian 12, an **"OS Level" upgrade is required**. There is no in-place software-only update from FPP 9.x.
+  **Important:** FPP10 needs a OS level upgrade. If your Pi can run 64-bit (Pi 3/4/5, Zero 2W, CM4/CM5), we recommend changing to the 64-bit image.
 
-**If you have a 64-bit capable Pi (Pi 3, 4, 5, Zero 2W, CM4/CM5), we strongly recommend re-imaging with the new 64-bit `Pi64` image** rather than staying on a 32-bit system. Switching architectures cannot be done as an in-place upgrade.
+  ### Option A — Fresh install (required if moving 32-bit → 64-bit)
+  1. Back up your FPP config.
+  2. Flash the new FPP10 image to your SD card/drive.
+  3. Restore your config.
 
-- **Re-image (recommended)** — Back up your configuration, flash a fresh FPP 10 image, then restore the configuration. This is the only way to move a 32-bit system to the new 64-bit image.
-- **In-place upgrade (same architecture only)** — This requires you to have the latest FPP 9.x (or the latest 8.x with all updates) already running on the device. On the "About" page in FPP, there is an "Upgrade OS" choice selection where the appropriate 10.0 image can be selected. FPP will automatically download the fppos file and install the upgrade. It will take a LONG time. When done, it should reboot into 10.0. At that point, go to the Uploads tab of the FPP File Manager and delete the fppos file. Note: In SOME cases, the reboot will fail due to library replacement. In that case, a power cycle may be required to get it back up and running.
+  ### Option B — In-place upgrade (only if staying on the same architecture)
+  1. Make sure you're on the latest FPP 9.x (or fully updated 8.x) first.
+  2. Go to **About → Upgrade OS**, pick the 10.0 image for your board.
+  3. Let it download, install, and reboot.
+  4. Delete the `fppos` file from **File Manager → Uploads**.
+  5. If it fails to boot afterward, just power-cycle it — some devices need that due to library changes.
 
-## Selecting an image
+  ### Which image do I need?
+  | Board | Image |
+  |---|---|
+  | 64-bit capable Pi (3/4/5, Zero 2W, CM4/CM5) | `FPP-v10.0-Pi64.img.zip` |
+  | Older/32-bit-only Pi | `FPP-v10.0-Pi.img.zip` |
+  | BeagleBone Black/Green/PocketBeagle/Green Gateway | `FPP-v10.0-BBB.img.zip` |
+  | PocketBeagle2 | `FPP-v10.0-BB64.img.zip` |
 
-For 64-bit capable Raspberry Pi's (Pi 3, Pi 4, Pi 5, Pi Zero 2W, Compute Module 4/5) — **recommended**
-- FPP-v10.0-Pi64.img.zip
-
-For older / 32-bit-only Raspberry Pi's (Pi B, Pi B+, Pi Zero, Pi Zero W)
-- FPP-v10.0-Pi.img.zip
-
-For Beaglebone Black, Beaglebone Green, PocketBeagle, and Beaglebone Green Gateway use this image
-- FPP-v10.0-BBB.img.zip
-
-For PocketBeagle2 use this image
-- FPP-v10.0-BB64.img.zip
-
-# Additional features not part of the Pi/BBB Images
-- FPP continues to run natively on **macOS**. It's not a simple image and must be "installed" from source — download the https://raw.githubusercontent.com/FalconChristmas/fpp/master/SD/FPP_Install_Mac.sh file and run it to get all the pieces working.
-- FPP can be installed on **Armbian-based Single Board Computers** (Orange Pi's, Banana Pi's, Nano Pi's, Libre SBC's, etc.) built on Debian 13 (Trixie). Because every Armbian distribution is tied to a specific device we cannot provide images for all of them, but installing is not hard — see SD/README.Armbian: https://github.com/FalconChristmas/fpp/blob/master/SD/README.Armbian
-- FPP can be installed on **other Debian/Ubuntu Linux systems** (NUC, x86 server, generic SBC), including Debian 13 (Trixie) and Ubuntu 24.04 LTS — see SD/README.Debian: https://github.com/FalconChristmas/fpp/blob/master/SD/README.Debian
-- FPP can be run under **Docker** (amd64 and arm64), including a Dev Container for development.
+  > Other Debian/Ubuntu or Armbian-based SBCs don't have a pre-built image — install from source instead.
