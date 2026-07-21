@@ -57,6 +57,8 @@ See below for further details
 
 ---
 
+#FPP 10 Beta 1 Release details:
+
 ## Faster, Re-worked Boot Process
 
 - Debian 12 → **Debian 13 "Trixie"** brings a newer kernel, newer libraries, and a reworked boot sequence that's faster end-to-end
