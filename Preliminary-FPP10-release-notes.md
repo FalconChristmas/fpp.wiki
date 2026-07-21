@@ -15,13 +15,47 @@ Thanks to all those who contributed through the FPP 10.0 development process in 
 - **Revamped GPIO input page** — new features to unleash the interactivity in your display
 - **And much, much more** - RGBW features, Channel tester, 3D Virtual Display, Improved System Health Check
 
+See below for further details
+
 ---
 
-## Raspberry Pi 64-bit Images
+## Upgrading to FPP 10
 
-- Brand new **arm64 images** recommended for all 64-bit capable Pi's (Pi 3, Pi 4, Pi 5, Pi Zero 2W, Compute Module 4/5)
-- The original 32-bit "Pi" image remains available for older/32-bit-only boards (Pi B, B+, Zero, Zero W)
+- Brand new **arm64 images** recommended for all 64-bit capable Pi's (Pi 3, Pi 4, Pi 5, Pi Zero 2W, Compute Module 4/5) and PocketBagle2
+- The original 32-bit images remains available for older/32-bit-only boards (Pi B, B+, Zero, Zero W) & other Beagles
 - **Moving from 32-bit to 64-bit requires re-imaging** — an in-place OS upgrade cannot switch architectures. Back up your config, flash the new image, restore config.
+
+**Option A — Fresh install** (required if moving 32-bit → 64-bit)
+1. Back up your FPP config
+2. Flash the FPP10 image
+3. Restore your config
+
+**Option B — In-place upgrade** (only if staying on the same architecture)
+1. Make sure you're fully updated on FPP 9.x (or 8.x) first
+2. About → Upgrade OS → pick the 10.0 image for your board
+3. Let it download, install, and reboot
+4. Delete the `fppos` file from File Manager → Uploads
+5. If it fails to boot, power-cycle it (some devices need this due to library changes)
+
+### Which image do I need?
+
+| Board | Image |
+|---|---|
+| 64-bit capable Pi (3/4/5, Zero 2W, CM4/CM5) | `FPP-v10.0-beta1-Pi64.img.zip` |
+| Older/32-bit-only Pi | `FPP-v10.0-beta1-Pi.img.zip` |
+| BeagleBone Black/Green/PocketBeagle/Green Gateway | `FPP-v10.0-beta1-BBB.img.zip` |
+| PocketBeagle2 | `FPP-v10.0-beta1-BB64.img.zip`
+
+## Backwards Compatibility Notes
+- Only **in-kernel WiFi drivers** are included now — some older USB WiFi adapters may no longer work post-upgrade
+- **VLC and SDL media backends removed** — replaced by GStreamer/PipeWire
+- **`rpi_ws281x` driver dropped** — Pi string outputs now use DPIPixels
+- Only **in-kernel WiFi drivers** included; some older USB adapters may stop working
+- **"Remote XXXX" FPP commands removed** (deprecated since 9.0) — use normal FPP commands with MultiSync checkbox and target set
+- **"FPD" dongle / PixelNet output removed** (deprecated since 9.0)
+- Debian 12 → 13 library upgrades mean **most plugins will need updating/reinstalling**
+
+---
 
 ## Faster, Re-worked Boot Process
 
@@ -80,7 +114,7 @@ FPP's audio/video pipeline has been rebuilt from the ground up. The legacy VLC a
 - GPIO Open-drain pin mode support
 - Support for GPIO expanders without an INT pin
 
-**WLED Compatibility**
+**WLED Improvements**
 - WLED-Native discovery API and simple overlay UI
 - WLED audio-reactive networking, additional ported WLED FX effects
 - RGBW support in Pixel Overlay Model systems
@@ -97,37 +131,4 @@ FPP's audio/video pipeline has been rebuilt from the ground up. The legacy VLC a
 - Frontend modernized: `bootstrap-table` replaces `tablesorter`, jQuery 4.x, FontAwesome 7.x, Bootstrap 5.3.8
 - fppd status pushed over WebSocket instead of polled
 
-
----
-
-## Backwards Compatibility Notes
-- Only **in-kernel WiFi drivers** are included now — some older USB WiFi adapters may no longer work post-upgrade
-- **VLC and SDL media backends removed** — replaced by GStreamer/PipeWire
-- **`rpi_ws281x` driver dropped** — Pi string outputs now use DPIPixels
-- Only **in-kernel WiFi drivers** included; some older USB adapters may stop working
-- **"Remote XXXX" FPP commands removed** (deprecated since 9.0) — use normal FPP commands with MultiSync checkbox and target set
-- **"FPD" dongle / PixelNet output removed** (deprecated since 9.0)
-- Debian 12 → 13 library upgrades mean **most plugins will need updating/reinstalling**
-
-## Upgrading to FPP 10
-
-**Option A — Fresh install** (required if moving 32-bit → 64-bit)
-1. Back up your FPP config
-2. Flash the FPP10 image
-3. Restore your config
-
-**Option B — In-place upgrade** (only if staying on the same architecture)
-1. Make sure you're fully updated on FPP 9.x (or 8.x) first
-2. About → Upgrade OS → pick the 10.0 image for your board
-3. Let it download, install, and reboot
-4. Delete the `fppos` file from File Manager → Uploads
-5. If it fails to boot, power-cycle it (some devices need this due to library changes)
-
-### Which image do I need?
-
-| Board | Image |
-|---|---|
-| 64-bit capable Pi (3/4/5, Zero 2W, CM4/CM5) | `FPP-v10.0-beta1-Pi64.img.zip` |
-| Older/32-bit-only Pi | `FPP-v10.0-beta1-Pi.img.zip` |
-| BeagleBone Black/Green/PocketBeagle/Green Gateway | `FPP-v10.0-beta1-BBB.img.zip` |
-| PocketBeagle2 | `FPP-v10.0-beta1-BB64.img.zip` |
+ |
