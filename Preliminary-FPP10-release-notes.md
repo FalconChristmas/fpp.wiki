@@ -54,6 +54,7 @@
   - Randomization indicators on playlists
   - Numerous playlist teardown, locking, and nested-playlist stability fixes
 - New features for Capes/Hats/Outputs
+  - DPIPixels: full string length on all outputs is now supported on capes which use latch chips to provide multiple sets of outputs.  This includes the K8-Pi.  Previously onboard and external outputs were split into banks.
   - DPIPixels: variable, per-sequence frame rate without a reboot; Raspberry Pi string outputs migrated from `rpi_ws281x` to DPIPixels
   - BBShiftPanel (Beagle panel driver): PWM panel chip support (FM6363C, FM6126A/FM6127, FM6353/ICN2153, FM6373/DP32019B), 16-output support, higher refresh rates, and a shared panels+strings cape
   - Falcon V4 and V5 smart receiver protocol support (BBB48String)
