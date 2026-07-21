@@ -57,7 +57,7 @@ See below for further details
 
 ---
 
-#FPP 10 Beta 1 Release details:
+# FPP 10 Beta 1 Release details:
 
 ## Faster, Re-worked Boot Process
 
