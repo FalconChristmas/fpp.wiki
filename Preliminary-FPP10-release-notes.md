@@ -14,6 +14,7 @@ Thanks to all those who contributed through the FPP 10.0 development process in 
 - **Revamped Plugin Manager** — find, install and upgrade relevant plugins faster
 - **Revamped GPIO input page** — new features to unleash the interactivity in your display
 - **And much, much more** - RGBW features, Channel tester, 3D Virtual Display, Improved System Health Check
+- **New Calendar view of Schedule
 
 See below for further details
 
@@ -102,6 +103,7 @@ FPP's audio/video pipeline has been rebuilt from the ground up. The legacy VLC a
 
 **Capes / Hats / Outputs**
 - DPIPixels: full string length on all outputs for capes with latch chips (e.g. K8-Pi), variable frame rate without reboot
+- DPIPixels: Framerate improvements based on configure pixels per port
 - Raspberry Pi string outputs migrated from `rpi_ws281x` to DPIPixels
 - BBShiftPanel: new PWM panel chip support, 16-output support, higher refresh rates, shared panels+strings cape
 - Falcon V4/V5 smart receiver protocol support (BBB48String)
