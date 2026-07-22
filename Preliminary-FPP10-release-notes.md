@@ -14,7 +14,7 @@ Thanks to all those who contributed through the FPP 10.0 development process in 
 - **Revamped Plugin Manager** — find, install and upgrade relevant plugins faster
 - **Revamped GPIO input page** — new features to unleash the interactivity in your display
 - **And much, much more** - RGBW features, Channel tester, 3D Virtual Display, Improved System Health Check
-- **New Calendar view of Schedule
+- **New Calendar view of Schedule** - easier to understand display of your schedules
 
 See below for further details
 
